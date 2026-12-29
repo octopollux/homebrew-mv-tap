@@ -1,7 +1,7 @@
 class MachineVioletNightly < Formula
   desc "AI Dungeon Master for tabletop RPGs"
   homepage "https://github.com/octopollux/machine-violet"
-  version "1.1.0-nightly.20261227-0611"
+  version "1.1.0-nightly.20261229-0613"
 
   license "MIT"
 
@@ -10,14 +10,14 @@ class MachineVioletNightly < Formula
   on_macos do
     on_arm do
       url "https://github.com/octopollux/machine-violet/releases/download/nightly/machine-violet-nightly-darwin-arm64.tar.gz"
-      sha256 "cd7f19b9093954894218e87b306b43a89434655f94469b08677ffa0f0d9d114f"
+      sha256 "073a098a0b162b8118cdc3accc4994be5f1b3c86f3c8056b5f50d5e1a422abc3"
     end
   end
 
   on_linux do
     on_intel do
       url "https://github.com/octopollux/machine-violet/releases/download/nightly/machine-violet-nightly-linux-x64.tar.gz"
-      sha256 "cd824ce96d03d1ab003d030fd8abcfc3896db0d5dcb95f21d1bb5225f86a1088"
+      sha256 "b53be34fd71f46d50d770be03c430051a4ae71b10d0aaf4eb919a554d6e4c9e9"
     end
   end
 
